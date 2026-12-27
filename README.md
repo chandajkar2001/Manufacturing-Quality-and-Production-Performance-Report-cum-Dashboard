@@ -3,3 +3,4 @@ A manufacturing manager wants a single view of production volume, production cos
 ![query result](Defect_Category_and_Delay_group[1].PNG)
 ![query result](Average_Defect_rate[1].PNG)
 ![query result](Sum_of_Defect_rate[1].PNG)
+![query result](Total_cost_&_Average_quality_score[1].PNG)
